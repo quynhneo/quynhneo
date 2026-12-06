@@ -1,5 +1,5 @@
 ### Hi there, I am Minh  👋
-- I am a physicist by training, and my main career is in physics. My GitHub is mostly about data science/machine learning projects.
+- I am a physicist by training and current working on physical AI for the semiconductor industry. I develop machine learning capability for semiconductor metrology tools but that works is proprietary so this site are my open sources projects.
 - 🔭 I worked on [topic modeling](https://github.com/quynhneo/detm-arxiv) and [dialect map](https://github.com/ds3-nyu-archive/ds-dialect-map) of the arxiv articles in collaboration with Professor of Physics [Kyle Cranmer](https://as.nyu.edu/content/nyu-as/as/faculty/kyle-s-cranmer.html), [Sinclert Pérez](https://github.com/Sinclert) and [Data Science and Software Services](https://github.com/ds3-nyu-archive) at New York University.
 - Open-source highlights: 
  
